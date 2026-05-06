@@ -1,0 +1,20 @@
+# Ignore sensitive configuration files
+noperson-finally/src/main/resources/application.yml
+
+# Ignore node_modules
+**/node_modules/
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
+
+# Ignore build outputs
+**/target/
+**/dist/
+**/build/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+*.log
