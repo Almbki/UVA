@@ -1,5 +1,9 @@
 # Ignore sensitive configuration files
 noperson-finally/src/main/resources/application.yml
+noperson-finally/backend/.env
+
+# Ignore virtual environments
+**/.venv/
 
 # Ignore node_modules
 **/node_modules/
